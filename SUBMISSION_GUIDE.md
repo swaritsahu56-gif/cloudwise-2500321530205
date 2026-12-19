@@ -65,8 +65,8 @@ git push
 | **Name** | `Swarit Sahu` |
 | **Section** | `AIML-B` |
 | **Problem Chosen** | `Problem 2: CloudWise` |
-| **Deployed frontend URL** | `https://<your-vercel-app>.vercel.app` *(copy from Vercel dashboard)* |
-| **Backend /health endpoint URL** | `https://<your-render-service>.onrender.com/health` *(copy from Render dashboard)* |
+| **Deployed frontend URL** | `https://cloudwise-plum.vercel.app` |
+| **Backend /health endpoint URL** | `https://cloudwise-2500321530205.onrender.com/health` |
 | **Public GitHub repository URL** | `https://github.com/swaritsahu56-gif/cloudwise-2500321530205` |
 | **Demo video link (2 to 3 minutes)** | Upload your screen recording (see script below) to YouTube (Unlisted) or Google Drive ("Anyone with the link can view") |
 | **Architecture diagram link (PNG or PDF)** | `https://github.com/swaritsahu56-gif/cloudwise-2500321530205/blob/main/docs/architecture.png` |

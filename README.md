@@ -14,8 +14,8 @@
 | **Personal Variant Suffix** | `05` (last two digits of `2500321530205`) |
 | **Public GitHub Repository** | [https://github.com/swaritsahu56-gif/cloudwise-2500321530205](https://github.com/swaritsahu56-gif/cloudwise-2500321530205) |
 | **Architecture Diagram Link** | [https://github.com/swaritsahu56-gif/cloudwise-2500321530205/blob/main/docs/architecture.png](https://github.com/swaritsahu56-gif/cloudwise-2500321530205/blob/main/docs/architecture.png) |
-| **Live Frontend URL (Vercel)** | `https://<your-vercel-app>.vercel.app` *(update after Vercel deploy)* |
-| **Backend `/health` URL (Render)** | `https://<your-render-api>.onrender.com/health` *(update after Render deploy)* |
+| **Live Frontend URL (Vercel)** | [https://cloudwise-plum.vercel.app](https://cloudwise-plum.vercel.app) |
+| **Backend `/health` URL (Render)** | [https://cloudwise-2500321530205.onrender.com/health](https://cloudwise-2500321530205.onrender.com/health) |
 | **Evaluator Test Login** | Email: `evaluator@abescloud.edu` · Password: `Eval@Cloud2026!` |
 
 ---

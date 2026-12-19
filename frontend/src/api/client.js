@@ -1,4 +1,10 @@
-const rawBase = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const defaultApiBase =
+  typeof window !== 'undefined' &&
+  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+    ? 'http://localhost:5000'
+    : 'https://cloudwise-2500321530205.onrender.com';
+
+const rawBase = import.meta.env.VITE_API_URL || defaultApiBase;
 export const API_BASE_URL = rawBase.replace(/\/+$/, '');
 
 const TOKEN_KEY = 'cloudwise_jwt_token';
