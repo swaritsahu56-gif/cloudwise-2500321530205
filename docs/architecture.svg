@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1280" height="760" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Banner -->
+  <rect x="32" y="24" width="1216" height="84" rx="14" fill="url(#headerGrad)" filter="url(#shadow)"/>
+  <text x="60" y="60" fill="#ffffff" font-size="25" font-weight="800">CloudWise — Cloud Service-Model, Cost &amp; Elasticity Architecture</text>
+  <text x="60" y="88" fill="#cbd5e1" font-size="14" font-weight="500">Problem 2 · Student: Swarit Sahu · Roll No: 2500321530205 (Variant #05) · Section: AIML-B · Zero-Cost Tier</text>
+  <rect x="1030" y="44" width="194" height="40" rx="20" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-width="1.5"/>
+  <text x="1127" y="69" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="700">Units 1, 2 &amp; 3 · 100% Free</text>
+
+  <!-- Layer Labels -->
+  <text x="135" y="142" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1">CLIENT LAYER</text>
+  <text x="445" y="142" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700" letter-spacing="1">PRESENTATION LAYER (VERCEL)</text>
+  <text x="820" y="142" text-anchor="middle" fill="#4338ca" font-size="12" font-weight="700" letter-spacing="1">APPLICATION LAYER (RENDER)</text>
+  <text x="1135" y="142" text-anchor="middle" fill="#047857" font-size="12" font-weight="700" letter-spacing="1">DATA &amp; SOURCE LAYER</text>
+
+  <!-- Column 1: Client / Evaluator -->
+  <rect x="40" y="164" width="190" height="230" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="40" y="164" width="190" height="42" rx="14" fill="#334155"/>
+  <rect x="40" y="192" width="190" height="14" fill="#334155"/>
+  <text x="135" y="190" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">Student / Evaluator</text>
+  <text x="58" y="232" fill="#0f172a" font-size="13" font-weight="700">Web Browser (HTTPS)</text>
+  <text x="58" y="256" fill="#475569" font-size="12">• Workload Questionnaire</text>
+  <text x="58" y="278" fill="#475569" font-size="12">• ABES Cost Sliders</text>
+  <text x="58" y="300" fill="#475569" font-size="12">• 24h Auto-Scale Sim</text>
+  <text x="58" y="322" fill="#475569" font-size="12">• Evaluator Login:</text>
+  <rect x="54" y="334" width="162" height="42" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="135" y="352" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">evaluator@abescloud.edu</text>
+  <text x="135" y="368" text-anchor="middle" fill="#1e40af" font-size="11">Role: evaluator (JWT)</text>
+
+  <!-- Health Check Probe Box -->
+  <rect x="40" y="432" width="190" height="145" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="40" y="432" width="190" height="38" rx="14" fill="#0f172a"/>
+  <rect x="40" y="458" width="190" height="12" fill="#0f172a"/>
+  <text x="135" y="456" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">Evaluation Probe</text>
+  <text x="58" y="494" fill="#0f172a" font-size="12" font-weight="700">GET /health</text>
+  <text x="58" y="516" fill="#475569" font-size="11">Returns JSON:</text>
+  <text x="58" y="534" fill="#059669" font-size="11" font-weight="700">• roll_no: "2500321530205"</text>
+  <text x="58" y="551" fill="#059669" font-size="11" font-weight="700">• problem: "Problem 2"</text>
+  <text x="58" y="568" fill="#059669" font-size="11" font-weight="700">• commit: &lt;git_sha&gt;</text>
+
+  <!-- Column 2: Frontend on Vercel -->
+  <rect x="295" y="164" width="300" height="413" rx="14" fill="#ffffff" stroke="#3b82f6" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="295" y="164" width="300" height="48" rx="14" fill="#2563eb"/>
+  <rect x="295" y="198" width="300" height="14" fill="#2563eb"/>
+  <text x="445" y="194" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">Vercel Edge CDN (Hobby Free)</text>
+  <text x="316" y="236" fill="#1e3a8a" font-size="13" font-weight="700">React 18 + Vite Single-Page App</text>
+
+  <rect x="316" y="252" width="258" height="62" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="330" y="274" fill="#1e40af" font-size="12" font-weight="700">1. Service &amp; Deployment Advisor</text>
+  <text x="330" y="294" fill="#475569" font-size="11">IaaS/PaaS/SaaS + Public/Private/Hybrid/Community</text>
+
+  <rect x="316" y="326" width="258" height="62" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="330" y="348" fill="#1e40af" font-size="12" font-weight="700">2. ABES Cloud Cost Comparator</text>
+  <text x="330" y="368" fill="#475569" font-size="11">USD/INR Monthly Bill + 12-Month CapEx vs OpEx</text>
+
+  <rect x="316" y="400" width="258" height="62" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="330" y="422" fill="#1e40af" font-size="12" font-weight="700">3. 24h Auto-Scaling Simulator</text>
+  <text x="330" y="442" fill="#475569" font-size="11">SVG Load vs Elastic Nodes &amp; Scale Event Log</text>
+
+  <rect x="316" y="474" width="258" height="82" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="330" y="496" fill="#0f172a" font-size="12" font-weight="700">Stateless Client Architecture</text>
+  <text x="330" y="516" fill="#475569" font-size="11">• SPA Routing via vercel.json</text>
+  <text x="330" y="534" fill="#475569" font-size="11">• JWT Bearer Auth in API Client</text>
+  <text x="330" y="550" fill="#475569" font-size="11">• Custom Zero-Bloat SVG Charts</text>
+
+  <!-- Column 3: Backend on Render -->
+  <rect x="665" y="164" width="310" height="413" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="665" y="164" width="310" height="48" rx="14" fill="#4f46e5"/>
+  <rect x="665" y="198" width="310" height="14" fill="#4f46e5"/>
+  <text x="820" y="194" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="800">Render Web Service (Free Tier)</text>
+  <text x="686" y="236" fill="#312e81" font-size="13" font-weight="700">Node.js 20+ · Express REST API</text>
+
+  <rect x="686" y="252" width="268" height="58" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="700" y="274" fill="#3730a3" font-size="12" font-weight="700">Auth &amp; Security Middleware</text>
+  <text x="700" y="294" fill="#475569" font-size="11">POST /api/auth/login · bcryptjs + JWT + CORS</text>
+
+  <rect x="686" y="322" width="268" height="84" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="700" y="344" fill="#3730a3" font-size="12" font-weight="700">CloudWise Advisor Engine</text>
+  <text x="700" y="364" fill="#475569" font-size="11">• POST /api/advisor/recommend</text>
+  <text x="700" y="380" fill="#475569" font-size="11">• POST /api/advisor/compare-costs</text>
+  <text x="700" y="396" fill="#475569" font-size="11">• POST /api/advisor/simulate-scaling</text>
+
+  <rect x="686" y="418" width="268" height="72" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="700" y="440" fill="#3730a3" font-size="12" font-weight="700">ABES Rate Card &amp; Variant #05</text>
+  <text x="700" y="460" fill="#475569" font-size="11">• GET /api/rate-card (Suffix 05 defaults)</text>
+  <text x="700" y="476" fill="#475569" font-size="11">• GET /health (roll_no, problem, commit)</text>
+
+  <rect x="686" y="502" width="268" height="54" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="700" y="523" fill="#0f172a" font-size="12" font-weight="700">Tenant Scenario Persistence</text>
+  <text x="700" y="541" fill="#475569" font-size="11">GET / POST / DELETE /api/scenarios (JWT)</text>
+
+  <!-- Column 4: Database & GitHub -->
+  <rect x="1030" y="164" width="215" height="230" rx="14" fill="#ffffff" stroke="#059669" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="1030" y="164" width="215" height="46" rx="14" fill="#059669"/>
+  <rect x="1030" y="196" width="215" height="14" fill="#059669"/>
+  <text x="1137" y="193" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">Neon PostgreSQL (Free)</text>
+  <text x="1048" y="234" fill="#065f46" font-size="12" font-weight="700">Managed Serverless SQL</text>
+  <text x="1048" y="258" fill="#334155" font-size="12">• Table: users</text>
+  <text x="1048" y="278" fill="#475569" font-size="11">  (id, email, role, hash)</text>
+  <text x="1048" y="302" fill="#334155" font-size="12">• Table: scenarios</text>
+  <text x="1048" y="322" fill="#475569" font-size="11">  (id, user_id, JSONB)</text>
+  <rect x="1046" y="338" width="183" height="42" rx="6" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="1137" y="356" text-anchor="middle" fill="#065f46" font-size="11" font-weight="700">Auto-Fallback: JSON Store</text>
+  <text x="1137" y="371" text-anchor="middle" fill="#047857" font-size="10">when DATABASE_URL unset</text>
+
+  <rect x="1030" y="432" width="215" height="145" rx="14" fill="#ffffff" stroke="#475569" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="1030" y="432" width="215" height="40" rx="14" fill="#1e293b"/>
+  <rect x="1030" y="460" width="215" height="12" fill="#1e293b"/>
+  <text x="1137" y="458" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">GitHub (Public Repo)</text>
+  <text x="1048" y="496" fill="#0f172a" font-size="12" font-weight="700">CI/CD Auto-Deploy Source</text>
+  <text x="1048" y="518" fill="#475569" font-size="11">• Triggers Vercel &amp; Render</text>
+  <text x="1048" y="537" fill="#475569" font-size="11">• Injects RENDER_GIT_COMMIT</text>
+  <text x="1048" y="556" fill="#475569" font-size="11">• Stores /docs/architecture.png</text>
+
+  <!-- Arrows -->
+  <line x1="230" y1="270" x2="292" y2="270" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="261" y="260" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="700">HTTPS</text>
+
+  <line x1="595" y1="365" x2="662" y2="365" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <text x="629" y="346" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="700">REST API</text>
+  <text x="629" y="358" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="700">+ JWT</text>
+
+  <line x1="975" y1="280" x2="1027" y2="280" stroke="#059669" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <text x="1001" y="263" text-anchor="middle" fill="#047857" font-size="10" font-weight="700">TLS</text>
+  <text x="1001" y="274" text-anchor="middle" fill="#047857" font-size="10" font-weight="700">pg SQL</text>
+
+  <path d="M 230 505 L 265 505 L 265 612 L 820 612 L 820 580" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrowSlate)"/>
+  <text x="530" y="604" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">Evaluator Health Verification: GET https://&lt;render-app&gt;.onrender.com/health</text>
+
+  <line x1="1030" y1="504" x2="978" y2="504" stroke="#475569" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowSlate)"/>
+  <text x="1004" y="495" text-anchor="middle" fill="#475569" font-size="9" font-weight="700">Deploy</text>
+
+  <!-- Footer Strip -->
+  <rect x="32" y="646" width="1216" height="86" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="56" y="676" fill="#0f172a" font-size="13" font-weight="800">Cloud Services Used Per Layer (Zero-Cost Approved Stack):</text>
+  <text x="56" y="700" fill="#334155" font-size="12">• Frontend / Static Hosting: Vercel (React + Vite)   • Backend API Compute: Render Web Service (Node.js + Express)</text>
+  <text x="56" y="720" fill="#334155" font-size="12">• Database: Neon Serverless PostgreSQL (with local JSON fallback)   • Source &amp; Diagram Hosting: GitHub Public Repository</text>
+</svg>
